@@ -1,0 +1,9 @@
+# torch dipasang terpisah di Dockerfile (versi CPU, lebih kecil). Untuk lokal:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+fastapi
+uvicorn[standard]
+sentence-transformers
+transformers
+scikit-learn
+joblib
+numpy
