@@ -1,0 +1,12 @@
+# Dependensi dan hasil build
+node_modules/
+dist/
+
+# Variabel lingkungan: salin .env.example menjadi .env di komputer masing-masing.
+# Untuk deploy, isi di Vercel (Settings > Environment Variables).
+.env
+.env.*
+!.env.example
+
+*.log
+.vercel/
